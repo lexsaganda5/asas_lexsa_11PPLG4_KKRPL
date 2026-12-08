@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Login Website PPLG</title>
 
     <style>
@@ -11,157 +10,115 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', Arial, sans-serif;
+            font-family: Arial, sans-serif;
         }
 
         body {
+            background: linear-gradient(135deg, #dceeff, #ffffff);
             min-height: 100vh;
-            background: linear-gradient(135deg, #dcecff, #ffffff);
-            color: #092e78;
-        }
-
-        /* NAVBAR */
-
-        .navbar {
-            width: 100%;
-            padding: 20px 7%;
-            background: linear-gradient(90deg, #0750b9, #0874ed);
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
-            color: white;
+            padding: 20px;
         }
-
-        .navbar h2 {
-            font-size: 25px;
-        }
-
-        .navbar a {
-            color: white;
-            text-decoration: none;
-            margin-left: 25px;
-        }
-
-        /* CONTAINER */
 
         .container {
-            max-width: 1200px;
-            min-height: 85vh;
-            margin: auto;
-            padding: 50px 30px;
-
+            width: 100%;
+            max-width: 1100px;
+            min-height: 600px;
             display: flex;
             align-items: center;
-            justify-content: space-between;
-            gap: 40px;
+            justify-content: space-around;
+            background: white;
+            border-radius: 25px;
+            box-shadow: 0 5px 25px rgba(0, 80, 180, 0.2);
+            padding: 40px;
         }
 
-        /* BAGIAN WELCOME */
-
         .welcome {
-            flex: 1;
+            width: 50%;
             text-align: center;
+            padding: 20px;
         }
 
         .welcome h1 {
-            font-size: 43px;
             color: #073b91;
+            font-size: 38px;
             margin-bottom: 20px;
         }
 
         .welcome p {
-            font-size: 18px;
+            color: #24477f;
+            font-size: 17px;
             line-height: 1.6;
         }
 
         .illustration {
-            margin-top: 35px;
-            font-size: 110px;
+            font-size: 100px;
+            margin-top: 40px;
         }
-
-        .welcome .tagline {
-            margin-top: 20px;
-            color: #0874ed;
-            font-weight: bold;
-        }
-
-        /* BAGIAN LOGIN */
 
         .login-box {
-            width: 430px;
-            padding: 40px 35px;
-            background: white;
+            width: 400px;
+            background: #ffffff;
+            padding: 35px;
             border-radius: 25px;
-            box-shadow: 0 8px 30px rgba(0, 80, 180, 0.15);
+            box-shadow: 0 5px 20px rgba(0, 80, 180, 0.15);
             text-align: center;
-            border: 1px solid #cce0ff;
+            border: 1px solid #d5e6ff;
         }
 
         .logo {
-            width: 75px;
-            height: 75px;
+            width: 70px;
+            height: 70px;
             background: #0874ed;
             color: white;
             border-radius: 50%;
-            margin: auto;
-
             display: flex;
             justify-content: center;
             align-items: center;
-
-            font-size: 28px;
+            margin: auto;
+            font-size: 25px;
             font-weight: bold;
         }
 
         .login-box h2 {
-            font-size: 30px;
+            color: #073b91;
             margin-top: 15px;
             margin-bottom: 10px;
         }
 
         .login-box p {
+            color: #35517e;
             margin-bottom: 25px;
-            color: #526b94;
         }
-
-        /* INPUT */
 
         .input-box {
             width: 100%;
             padding: 15px;
-            margin-bottom: 17px;
-            border: 1px solid #c4dcff;
+            margin-bottom: 15px;
+            border: 1px solid #b8d5ff;
             border-radius: 15px;
             outline: none;
             font-size: 15px;
         }
 
-        .input-box:focus {
-            border-color: #0874ed;
-            box-shadow: 0 0 5px #9ac7ff;
-        }
-
-        /* OPTIONS */
-
         .options {
             display: flex;
             justify-content: space-between;
-            align-items: center;
             font-size: 13px;
-            margin-bottom: 22px;
+            margin-bottom: 20px;
         }
 
         .options a {
-            text-decoration: none;
             color: #0874ed;
+            text-decoration: none;
         }
-
-        /* BUTTON LOGIN */
 
         .login-btn {
             width: 100%;
             padding: 15px;
-            background: linear-gradient(90deg, #0874ed, #0750b9);
+            background: #0874ed;
             color: white;
             border: none;
             border-radius: 15px;
@@ -171,31 +128,21 @@
         }
 
         .login-btn:hover {
-            background: #06439c;
-        }
-
-        /* GOOGLE */
-
-        .divider {
-            margin: 20px 0;
-            color: #777;
+            background: #064eb5;
         }
 
         .google-btn {
             width: 100%;
-            padding: 14px;
+            padding: 13px;
             background: white;
             border: 1px solid #0874ed;
             border-radius: 15px;
             color: #073b91;
-            font-size: 15px;
             cursor: pointer;
         }
 
-        /* REGISTER */
-
         .register {
-            margin-top: 22px;
+            margin-top: 20px;
             font-size: 14px;
         }
 
@@ -205,79 +152,43 @@
             font-weight: bold;
         }
 
-        /* RESPONSIVE MOBILE */
+        /* Tampilan Mobile */
 
         @media screen and (max-width: 768px) {
 
-            .navbar {
-                padding: 18px 20px;
-            }
-
-            .navbar h2 {
-                font-size: 21px;
-            }
-
-            .navbar a {
-                font-size: 13px;
-                margin-left: 10px;
+            body {
+                padding: 15px;
             }
 
             .container {
                 flex-direction: column;
-                padding: 30px 18px;
-                gap: 25px;
+                padding: 20px;
             }
 
             .welcome {
                 width: 100%;
+                padding: 10px;
             }
 
             .welcome h1 {
-                font-size: 29px;
+                font-size: 27px;
             }
 
             .welcome p {
-                font-size: 15px;
+                font-size: 14px;
             }
 
             .illustration {
                 font-size: 65px;
                 margin-top: 15px;
+                margin-bottom: 20px;
             }
 
             .login-box {
                 width: 100%;
-                max-width: 430px;
-                padding: 30px 22px;
+                max-width: 400px;
+                padding: 25px 20px;
             }
-
-            .login-box h2 {
-                font-size: 26px;
-            }
-
-        }
-
-        /* RESPONSIVE HP KECIL */
-
-        @media screen and (max-width: 380px) {
-
-            .navbar a {
-                margin-left: 5px;
-                font-size: 11px;
-            }
-
-            .welcome h1 {
-                font-size: 25px;
-            }
-
-            .login-box {
-                padding: 25px 15px;
-            }
-
-            .options {
-                font-size: 11px;
-            }
-
         }
 
     </style>
@@ -285,26 +196,9 @@
 
 <body>
 
-    <!-- NAVBAR -->
-
-    <div class="navbar">
-
-        <h2>&lt;/&gt; PPLG</h2>
-
-        <div>
-            <a href="/">Beranda</a>
-            <a href="#">Tentang</a>
-        </div>
-
-    </div>
-
-
-    <!-- CONTAINER -->
-
     <div class="container">
 
-        <!-- WELCOME -->
-
+        <!-- Bagian Selamat Datang -->
         <div class="welcome">
 
             <h1>
@@ -314,23 +208,17 @@
             </h1>
 
             <p>
-                Masuk untuk mengakses informasi
-                lengkap tentang Jurusan PPLG.
+                Masuk untuk mengakses informasi lengkap
+                tentang Jurusan PPLG.
             </p>
 
             <div class="illustration">
-                💻 🎓 👩🏻‍💻
+                💻 🎓
             </div>
-
-            <p class="tagline">
-                Pengembangan Perangkat Lunak dan Gim
-            </p>
 
         </div>
 
-
-        <!-- LOGIN FORM -->
-
+        <!-- Bagian Login -->
         <div class="login-box">
 
             <div class="logo">
@@ -343,16 +231,14 @@
                 Masukkan akun Anda untuk melanjutkan
             </p>
 
-
             <form action="{{ route('proses_login') }}" method="POST">
-
                 @csrf
 
                 <input
                     type="email"
                     name="email"
                     class="input-box"
-                    placeholder="Email Anda"
+                    placeholder="Email"
                     required
                 >
 
@@ -367,7 +253,7 @@
                 <div class="options">
 
                     <label>
-                        <input type="checkbox" name="remember">
+                        <input type="checkbox">
                         Ingat saya
                     </label>
 
@@ -383,20 +269,15 @@
 
             </form>
 
+            <br>
 
-            <div class="divider">
-                ───── atau ─────
-            </div>
-
-            <button type="button" class="google-btn">
-                🌐 Login dengan Google
+            <button class="google-btn">
+                Login dengan Google
             </button>
-
 
             <div class="register">
 
                 Belum punya akun?
-
                 <a href="#">
                     Daftar di sini
                 </a>

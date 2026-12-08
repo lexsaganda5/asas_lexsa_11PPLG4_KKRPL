@@ -20,7 +20,7 @@ class AuthController extends Controller
         //Jalankan logika autentikasi yang ada di LoginRequest
         $request->authenticate();
 
-        return redirect()->intended('/dasboard');
+        return redirect()->route('dashboard');
     }
 
     //Memproses logout
